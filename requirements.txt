@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+python-dotenv
+pypdf
+ipykernel
+langchain_classic
